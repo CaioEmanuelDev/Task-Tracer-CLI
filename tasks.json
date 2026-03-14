@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "description": "Teste 1",
+    "status": "todo",
+    "createdAt": "2026-03-14T12:29:23.002Z",
+    "updatedAt": "2026-03-14T12:29:23.004Z"
+  },
+  {
+    "id": 2,
+    "description": "Teste 2",
+    "status": "done",
+    "createdAt": "2026-03-14T12:29:26.720Z",
+    "updatedAt": "2026-03-14T12:29:43.188Z"
+  }
+]
